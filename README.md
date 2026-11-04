@@ -6,7 +6,7 @@
 2. **Local ethnic minorities in Hong Kong**
 3. **Overseas Hong Kong families**
 
-Version: 2.2 (November 2026)
+Version: 1.0 (November 2026)
 
 ---
 
