@@ -49,7 +49,7 @@ Use English to help when needed. Add Jyutping for new phrases.
 | 唔該 | m4 goi1 | Please / Excuse me |
 | 多謝 | do1 ze6 | Thank you |
 | 埋單 | maai4 daan1 | Bill, please |
-| 打包 | daa2 baau1 | Takeaway |
+| 拎走 | ling1 zau2 | Takeaway |
 
 ---
 
