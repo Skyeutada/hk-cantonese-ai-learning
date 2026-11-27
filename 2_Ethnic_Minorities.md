@@ -45,8 +45,8 @@ Speak slowly and clearly. Add Jyutping for important sentences.
 | 新鮮 | san1 sin1 | Fresh |
 | 唔該 | m4 goi1 | Please |
 | 多謝 | do1 ze6 | Thank you |
-| 重啲 | cung5 di1 | Heavier / more |
-| 輕啲 | heng1 di1 | Lighter / less |
+| 重啲 | cung5 di1 | Heavier |
+| 輕啲 | heng1 di1 | Lighter |
 
 ---
 
